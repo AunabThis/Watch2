@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="watch_background_color">#F0E5DE</color>
+    <color name="watch_text_color">#171313</color>
+    <color name="watch_hint_color">#514943</color>
+    <color name="watch_accent_color">#C9A86A</color>
+</resources>

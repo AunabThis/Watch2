@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="CategoryTab">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:padding">@dimen/card_padding</item>
+        <item name="android:layout_marginEnd">@dimen/product_spacing</item>
+        <item name="android:textSize">@dimen/body_text_size</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="BottomNavIcon">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:padding">@dimen/card_padding</item>
+        <item name="android:scaleType">centerInside</item>
+    </style>
+
+</resources>
